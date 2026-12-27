@@ -1,11 +1,12 @@
 {
- "v": "9f938c0595",
+ "v": "7cf39d9a2b",
  "lang": "es",
  "src": "en",
  "review": "ai",
  "ui": {
   "title": "Academia",
-  "tabMarket": "Biblioteca",
+  "tabMarket": "Explorar",
+  "mmTitle": "Biblioteca",
   "tabLibrary": "Mi rincón",
   "tabChats": "Chats",
   "search": "Buscar un curso…",
@@ -1435,6 +1436,7 @@
   "المدرج": "Almudarraj",
   "المسلخ": "Almaslakh",
   "المكتبة": "Biblioteca",
+  "استكشف": "Explorar",
   "النشاط": "Actividad",
   "تاريخ البداية": "Fecha de inicio",
   "تاريخ النهاية": "Fecha de fin",

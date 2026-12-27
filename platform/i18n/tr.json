@@ -1,11 +1,12 @@
 {
- "v": "74da7037c5",
+ "v": "28ab50ee3d",
  "lang": "tr",
  "src": "en",
  "review": "ai",
  "ui": {
   "title": "Academia",
-  "tabMarket": "Kütüphane",
+  "tabMarket": "Keşfet",
+  "mmTitle": "Kütüphane",
   "tabLibrary": "Köşem",
   "tabChats": "Sohbetler",
   "search": "Ders ara…",
@@ -1359,6 +1360,7 @@
   "المدرج": "Almudarraj",
   "المسلخ": "Almaslakh",
   "المكتبة": "Kütüphane",
+  "استكشف": "Keşfet",
   "النشاط": "Etkinlik",
   "تاريخ البداية": "Başlangıç tarihi",
   "تاريخ النهاية": "Bitiş tarihi",

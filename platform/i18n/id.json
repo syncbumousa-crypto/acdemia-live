@@ -1,11 +1,12 @@
 {
- "v": "79d25d525e",
+ "v": "e394696852",
  "lang": "id",
  "src": "en",
  "review": "ai",
  "ui": {
   "title": "Academia",
-  "tabMarket": "Perpustakaan",
+  "tabMarket": "Jelajahi",
+  "mmTitle": "Perpustakaan",
   "tabLibrary": "Ruang Saya",
   "tabChats": "Obrolan",
   "search": "Cari mata kuliah…",
@@ -1359,6 +1360,7 @@
   "المدرج": "Almudarraj",
   "المسلخ": "Almaslakh",
   "المكتبة": "Perpustakaan",
+  "استكشف": "Jelajahi",
   "النشاط": "Aktivitas",
   "تاريخ البداية": "Tanggal mulai",
   "تاريخ النهاية": "Tanggal selesai",
