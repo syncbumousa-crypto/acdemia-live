@@ -1,5 +1,5 @@
 {
- "v": "a4ae90f35b",
+ "v": "74da7037c5",
  "lang": "tr",
  "src": "en",
  "review": "ai",
@@ -1342,7 +1342,8 @@
   "+ إضافة ترم": "+ Dönem ekle",
   "أضف مواد إلى ترمك من + بالأعلى.": "Yukarıdaki + ile dönemine ders ekle.",
   "أكاديميا — بلا مجتمع": "Academia — topluluksuz",
-  "إحصائياتي": "İstatistiklerim",
+  "البستان": "Bahçe",
+  "تعذّر فتح البستان. اضغط زرّه مرة ثانية": "Bahçe açılamadı. Düğmesine bir kez daha bas.",
   "إضافة مادة": "Ders ekle",
   "إعدادات الترم": "Dönem ayarları",
   "إنشاء حساب": "Hesap oluştur",

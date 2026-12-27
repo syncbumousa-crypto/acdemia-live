@@ -1,5 +1,5 @@
 {
- "v": "a34186a9eb",
+ "v": "9f938c0595",
  "lang": "es",
  "src": "en",
  "review": "ai",
@@ -1418,7 +1418,8 @@
   "+ إضافة ترم": "+ Añadir cuatrimestre",
   "أضف مواد إلى ترمك من + بالأعلى.": "Añade cursos a tu cuatrimestre con el + de arriba.",
   "أكاديميا — بلا مجتمع": "Academia — sin comunidad",
-  "إحصائياتي": "Mis estadísticas",
+  "البستان": "Huerto",
+  "تعذّر فتح البستان. اضغط زرّه مرة ثانية": "No se pudo abrir el huerto. Pulsa su botón otra vez.",
   "إضافة مادة": "Añadir curso",
   "إعدادات الترم": "Ajustes del cuatrimestre",
   "إنشاء حساب": "Crear cuenta",

@@ -1,5 +1,5 @@
 {
- "v": "1ebc040c07",
+ "v": "79d25d525e",
  "lang": "id",
  "src": "en",
  "review": "ai",
@@ -1342,7 +1342,8 @@
   "+ إضافة ترم": "+ Tambah semester",
   "أضف مواد إلى ترمك من + بالأعلى.": "Tambahkan mata kuliah ke semester Anda dari tombol + di atas.",
   "أكاديميا — بلا مجتمع": "Academia — tanpa komunitas",
-  "إحصائياتي": "Statistik saya",
+  "البستان": "Kebun",
+  "تعذّر فتح البستان. اضغط زرّه مرة ثانية": "Kebun tidak bisa dibuka. Ketuk tombolnya sekali lagi.",
   "إضافة مادة": "Tambah mata kuliah",
   "إعدادات الترم": "Pengaturan semester",
   "إنشاء حساب": "Buat akun",

@@ -1,5 +1,5 @@
 {
- "v": "0700af2315",
+ "v": "dc4b6bba32",
  "lang": "fr",
  "src": "en",
  "review": "ai",
@@ -1418,7 +1418,8 @@
   "+ إضافة ترم": "+ Ajouter un semestre",
   "أضف مواد إلى ترمك من + بالأعلى.": "Ajoutez des cours à votre semestre avec le + ci-dessus.",
   "أكاديميا — بلا مجتمع": "Academia — sans communauté",
-  "إحصائياتي": "Mes statistiques",
+  "البستان": "Verger",
+  "تعذّر فتح البستان. اضغط زرّه مرة ثانية": "Impossible d’ouvrir le verger. Appuyez à nouveau sur son bouton.",
   "إضافة مادة": "Ajouter un cours",
   "إعدادات الترم": "Réglages du semestre",
   "إنشاء حساب": "Créer un compte",
