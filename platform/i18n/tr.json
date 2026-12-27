@@ -1,5 +1,5 @@
 {
- "v": "d13c54aadb",
+ "v": "584131656b",
  "lang": "tr",
  "src": "en",
  "review": "ai",
@@ -1574,6 +1574,11 @@
   "إضافة": "Ekle",
   "هنا تظهر شروحك": "Videoların burada görünür",
   "أضف فيديو من جهازك أو الصق رابط يوتيوب من «+» تحت، ورتّبها في مجلدات على مسار.": "Cihazından video ekle ya da aşağıdaki «+» ile YouTube bağlantısı yapıştır, sonra klasörlerde bir yol boyunca düzenle.",
-  "لا شروح في هذه المساهمة بعد": "Bu katkıda henüz video yok"
+  "لا شروح في هذه المساهمة بعد": "Bu katkıda henüz video yok",
+  "حسابي": "Hesabım",
+  "الإشعارات": "Bildirimler",
+  "لا إشعارات بعد": "Henüz bildirim yok",
+  "هنا ستصلك الردود والإعجابات بمساهماتك وجديد موادّك": "Katkılarına gelen yanıtlar ve beğeniler ile derslerindeki yenilikler burada görünecek",
+  "اللغة": "Dil"
  }
 }

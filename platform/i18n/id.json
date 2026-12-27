@@ -1,5 +1,5 @@
 {
- "v": "a2ed7fe5bb",
+ "v": "80a4a01e03",
  "lang": "id",
  "src": "en",
  "review": "ai",
@@ -1574,6 +1574,11 @@
   "إضافة": "Tambah",
   "هنا تظهر شروحك": "Video Anda muncul di sini",
   "أضف فيديو من جهازك أو الصق رابط يوتيوب من «+» تحت، ورتّبها في مجلدات على مسار.": "Tambahkan video dari perangkat atau tempel tautan YouTube lewat “+” di bawah, lalu susun dalam folder di sepanjang jalur.",
-  "لا شروح في هذه المساهمة بعد": "Belum ada video di kontribusi ini"
+  "لا شروح في هذه المساهمة بعد": "Belum ada video di kontribusi ini",
+  "حسابي": "Akun saya",
+  "الإشعارات": "Notifikasi",
+  "لا إشعارات بعد": "Belum ada notifikasi",
+  "هنا ستصلك الردود والإعجابات بمساهماتك وجديد موادّك": "Balasan dan suka pada kontribusi Anda, serta kabar mata kuliah Anda, akan muncul di sini",
+  "اللغة": "Bahasa"
  }
 }

@@ -1,5 +1,5 @@
 {
- "v": "ba0c765e98",
+ "v": "b551d230ea",
  "lang": "es",
  "src": "en",
  "review": "ai",
@@ -1650,6 +1650,11 @@
   "إضافة": "Añadir",
   "هنا تظهر شروحك": "Aquí aparecen tus vídeos",
   "أضف فيديو من جهازك أو الصق رابط يوتيوب من «+» تحت، ورتّبها في مجلدات على مسار.": "Añade un vídeo desde tu dispositivo o pega un enlace de YouTube con «+» abajo, y ordénalos en carpetas a lo largo de una ruta.",
-  "لا شروح في هذه المساهمة بعد": "Aún no hay vídeos en esta aportación"
+  "لا شروح في هذه المساهمة بعد": "Aún no hay vídeos en esta aportación",
+  "حسابي": "Mi cuenta",
+  "الإشعارات": "Notificaciones",
+  "لا إشعارات بعد": "Aún no hay notificaciones",
+  "هنا ستصلك الردود والإعجابات بمساهماتك وجديد موادّك": "Aquí llegarán las respuestas y los «me gusta» de tus aportaciones, y las novedades de tus cursos",
+  "اللغة": "Idioma"
  }
 }
