@@ -1,5 +1,5 @@
 {
- "v": "d01e0626d0",
+ "v": "c9f77b55b4",
  "lang": "es",
  "src": "en",
  "review": "ai",
@@ -1683,6 +1683,8 @@
   "مجموعات أصدقاءك": "Grupos de tus amigos",
   "قريبًا": "Próximamente",
   "أصدقاءك المتصلين يطلعون هنا، ووش يذاكر كل واحد": "Tus amigos en línea aparecen aquí, con lo que están estudiando",
-  "المجموعات اللي داخلينها أصدقاءك تطلع هنا": "Los grupos en los que están tus amigos aparecen aquí"
+  "المجموعات اللي داخلينها أصدقاءك تطلع هنا": "Los grupos en los que están tus amigos aparecen aquí",
+  "مجلد واحد": "1 carpeta",
+  "{0} مجلدات": "{0} carpetas"
  }
 }

@@ -1,5 +1,5 @@
 {
- "v": "60cdcfb5e9",
+ "v": "e13595e85c",
  "lang": "tr",
  "src": "en",
  "review": "ai",
@@ -1607,6 +1607,8 @@
   "مجموعات أصدقاءك": "Arkadaşlarının grupları",
   "قريبًا": "Yakında",
   "أصدقاءك المتصلين يطلعون هنا، ووش يذاكر كل واحد": "Çevrimiçi arkadaşların ve ne çalıştıkları burada görünür",
-  "المجموعات اللي داخلينها أصدقاءك تطلع هنا": "Arkadaşlarının olduğu gruplar burada görünür"
+  "المجموعات اللي داخلينها أصدقاءك تطلع هنا": "Arkadaşlarının olduğu gruplar burada görünür",
+  "مجلد واحد": "1 klasör",
+  "{0} مجلدات": "{0} klasör"
  }
 }

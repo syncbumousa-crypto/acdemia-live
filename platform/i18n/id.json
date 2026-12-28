@@ -1,5 +1,5 @@
 {
- "v": "2ca33fda83",
+ "v": "c4c5d3d4db",
  "lang": "id",
  "src": "en",
  "review": "ai",
@@ -1607,6 +1607,8 @@
   "مجموعات أصدقاءك": "Grup temanmu",
   "قريبًا": "Segera hadir",
   "أصدقاءك المتصلين يطلعون هنا، ووش يذاكر كل واحد": "Teman yang online muncul di sini, beserta apa yang mereka pelajari",
-  "المجموعات اللي داخلينها أصدقاءك تطلع هنا": "Grup yang diikuti temanmu muncul di sini"
+  "المجموعات اللي داخلينها أصدقاءك تطلع هنا": "Grup yang diikuti temanmu muncul di sini",
+  "مجلد واحد": "1 folder",
+  "{0} مجلدات": "{0} folder"
  }
 }
