@@ -1,5 +1,5 @@
 {
- "v": "befdb81daf",
+ "v": "c00ba32a49",
  "lang": "fr",
  "src": "en",
  "review": "ai",
@@ -124,7 +124,6 @@
   "pkSrcDelS": "Supprimer",
   "pkSrcOf": "sur",
   "pkSrcUpImg": "Téléverser une image",
-  "cmPick": "Choisissez une section ci-dessus pour voir ses contributions",
   "pkSrcGenCov": "Couverture du cours",
   "pkTyBook": "Livre",
   "pkTyQ": "Banque de questions",
