@@ -1,5 +1,5 @@
 {
- "v": "23a7d4997f",
+ "v": "2ca33fda83",
  "lang": "id",
  "src": "en",
  "review": "ai",
@@ -1583,10 +1583,7 @@
   "إعجاب": "suka",
   "تعديل الملف": "Edit profil",
   "الإعدادات": "Pengaturan",
-  "مساهماتي": "Kontribusi saya",
   "الأصدقاء": "Teman",
-  "الأصدقاء قريبًا": "Teman segera hadir",
-  "هنا بتضيف أصدقاءك وتشوف بساتينهم": "Di sini kamu akan menambah teman dan melihat kebun mereka",
   "ما عندك مساهمات بعد": "Belum ada kontribusi",
   "ملخصاتك وبنوكك وشروحك تطلع هنا أول ما تنشرها": "Ringkasan, bank soal, dan videomu muncul di sini begitu diterbitkan",
   "ما قدرنا نجيب مساهماتك": "Kontribusimu tidak dapat dimuat",
@@ -1604,6 +1601,12 @@
   "توزيع الدرجات": "Pembagian nilai",
   "المواضيع": "Topik",
   "شروح": "Video",
-  "ملخصات وبنوك": "Ringkasan & bank soal"
+  "ملخصات وبنوك": "Ringkasan & bank soal",
+  "منشور": "Diterbitkan",
+  "متصلين الحين": "Sedang online",
+  "مجموعات أصدقاءك": "Grup temanmu",
+  "قريبًا": "Segera hadir",
+  "أصدقاءك المتصلين يطلعون هنا، ووش يذاكر كل واحد": "Teman yang online muncul di sini, beserta apa yang mereka pelajari",
+  "المجموعات اللي داخلينها أصدقاءك تطلع هنا": "Grup yang diikuti temanmu muncul di sini"
  }
 }

@@ -1,5 +1,5 @@
 {
- "v": "f08cac7a71",
+ "v": "d01e0626d0",
  "lang": "es",
  "src": "en",
  "review": "ai",
@@ -1659,10 +1659,7 @@
   "إعجاب": "me gusta",
   "تعديل الملف": "Editar perfil",
   "الإعدادات": "Ajustes",
-  "مساهماتي": "Mis aportes",
   "الأصدقاء": "Amigos",
-  "الأصدقاء قريبًا": "Los amigos llegan pronto",
-  "هنا بتضيف أصدقاءك وتشوف بساتينهم": "Aquí añadirás a tus amigos y visitarás sus huertos",
   "ما عندك مساهمات بعد": "Aún no tienes aportes",
   "ملخصاتك وبنوكك وشروحك تطلع هنا أول ما تنشرها": "Tus resúmenes, bancos y vídeos aparecen aquí en cuanto los publicas",
   "ما قدرنا نجيب مساهماتك": "No pudimos cargar tus aportes",
@@ -1680,6 +1677,12 @@
   "توزيع الدرجات": "Distribución de notas",
   "المواضيع": "Temas",
   "شروح": "Vídeos",
-  "ملخصات وبنوك": "Resúmenes y bancos"
+  "ملخصات وبنوك": "Resúmenes y bancos",
+  "منشور": "Publicado",
+  "متصلين الحين": "En línea ahora",
+  "مجموعات أصدقاءك": "Grupos de tus amigos",
+  "قريبًا": "Próximamente",
+  "أصدقاءك المتصلين يطلعون هنا، ووش يذاكر كل واحد": "Tus amigos en línea aparecen aquí, con lo que están estudiando",
+  "المجموعات اللي داخلينها أصدقاءك تطلع هنا": "Los grupos en los que están tus amigos aparecen aquí"
  }
 }

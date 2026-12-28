@@ -1,5 +1,5 @@
 {
- "v": "faf621013e",
+ "v": "60cdcfb5e9",
  "lang": "tr",
  "src": "en",
  "review": "ai",
@@ -1583,10 +1583,7 @@
   "إعجاب": "beğeni",
   "تعديل الملف": "Profili düzenle",
   "الإعدادات": "Ayarlar",
-  "مساهماتي": "Katkılarım",
   "الأصدقاء": "Arkadaşlar",
-  "الأصدقاء قريبًا": "Arkadaşlar yakında",
-  "هنا بتضيف أصدقاءك وتشوف بساتينهم": "Burada arkadaş ekleyecek ve bahçelerini gezeceksin",
   "ما عندك مساهمات بعد": "Henüz katkın yok",
   "ملخصاتك وبنوكك وشروحك تطلع هنا أول ما تنشرها": "Özetlerin, bankaların ve videoların yayımladığında burada görünür",
   "ما قدرنا نجيب مساهماتك": "Katkıların yüklenemedi",
@@ -1604,6 +1601,12 @@
   "توزيع الدرجات": "Not dağılımı",
   "المواضيع": "Konular",
   "شروح": "Videolar",
-  "ملخصات وبنوك": "Özetler ve bankalar"
+  "ملخصات وبنوك": "Özetler ve bankalar",
+  "منشور": "Yayımlandı",
+  "متصلين الحين": "Şu an çevrimiçi",
+  "مجموعات أصدقاءك": "Arkadaşlarının grupları",
+  "قريبًا": "Yakında",
+  "أصدقاءك المتصلين يطلعون هنا، ووش يذاكر كل واحد": "Çevrimiçi arkadaşların ve ne çalıştıkları burada görünür",
+  "المجموعات اللي داخلينها أصدقاءك تطلع هنا": "Arkadaşlarının olduğu gruplar burada görünür"
  }
 }
