@@ -1,5 +1,5 @@
 {
- "v": "fb12d53517",
+ "v": "c2b8c718fe",
  "lang": "id",
  "src": "en",
  "review": "ai",
@@ -1808,6 +1808,16 @@
   "لحظة…": "Sebentar…",
   "ما فيه شي بركنك لهذي المساحة": "Belum ada apa pun di ruang Anda untuk bagian ini",
   "إخفاء الشريط": "Sembunyikan bilah",
-  "إظهار الشريط": "Tampilkan bilah"
+  "إظهار الشريط": "Tampilkan bilah",
+  "الفلاتر": "Filter",
+  "مسح": "Hapus",
+  "الدكتور": "Dosen",
+  "ابحث…": "Cari…",
+  "الأترام": "Semester",
+  "كل الأترام": "Semua semester",
+  "الأرقام بالوقت، اضغط لتصير بالعدد": "Angka menampilkan waktu — tekan untuk jumlah",
+  "الأرقام بالعدد، اضغط لتصير بالوقت": "Angka menampilkan jumlah — tekan untuk waktu",
+  "بالوقت": "Waktu",
+  "بالعدد": "Jumlah"
  }
 }

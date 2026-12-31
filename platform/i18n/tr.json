@@ -1,5 +1,5 @@
 {
- "v": "91fa133d8e",
+ "v": "52868cbfc0",
  "lang": "tr",
  "src": "en",
  "review": "ai",
@@ -1808,6 +1808,16 @@
   "لحظة…": "Bir saniye…",
   "ما فيه شي بركنك لهذي المساحة": "Köşende bu alan için henüz bir şey yok",
   "إخفاء الشريط": "Çubuğu gizle",
-  "إظهار الشريط": "Çubuğu göster"
+  "إظهار الشريط": "Çubuğu göster",
+  "الفلاتر": "Filtreler",
+  "مسح": "Temizle",
+  "الدكتور": "Öğretim üyesi",
+  "ابحث…": "Ara…",
+  "الأترام": "Dönemler",
+  "كل الأترام": "Tüm dönemler",
+  "الأرقام بالوقت، اضغط لتصير بالعدد": "Sayılar süreyi gösteriyor — adet için basın",
+  "الأرقام بالعدد، اضغط لتصير بالوقت": "Sayılar adedi gösteriyor — süre için basın",
+  "بالوقت": "Süre",
+  "بالعدد": "Adet"
  }
 }

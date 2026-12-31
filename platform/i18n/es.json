@@ -1,5 +1,5 @@
 {
- "v": "b2309e43db",
+ "v": "c7f50ee06c",
  "lang": "es",
  "src": "en",
  "review": "ai",
@@ -1884,6 +1884,16 @@
   "لحظة…": "Un momento…",
   "ما فيه شي بركنك لهذي المساحة": "Tu rincón aún no tiene nada para este espacio",
   "إخفاء الشريط": "Ocultar la barra",
-  "إظهار الشريط": "Mostrar la barra"
+  "إظهار الشريط": "Mostrar la barra",
+  "الفلاتر": "Filtros",
+  "مسح": "Borrar",
+  "الدكتور": "Profesor",
+  "ابحث…": "Buscar…",
+  "الأترام": "Cuatrimestres",
+  "كل الأترام": "Todos los cuatrimestres",
+  "الأرقام بالوقت، اضغط لتصير بالعدد": "Los números muestran tiempo — pulsa para cantidad",
+  "الأرقام بالعدد، اضغط لتصير بالوقت": "Los números muestran cantidad — pulsa para tiempo",
+  "بالوقت": "Tiempo",
+  "بالعدد": "Cantidad"
  }
 }

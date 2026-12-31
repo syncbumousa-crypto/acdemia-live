@@ -1,5 +1,5 @@
 {
- "v": "c5f5db7892",
+ "v": "498ec9f2d2",
  "lang": "fr",
  "src": "en",
  "review": "ai",
@@ -1884,6 +1884,16 @@
   "لحظة…": "Un instant…",
   "ما فيه شي بركنك لهذي المساحة": "Rien dans votre coin pour cet espace",
   "إخفاء الشريط": "Masquer la barre",
-  "إظهار الشريط": "Afficher la barre"
+  "إظهار الشريط": "Afficher la barre",
+  "الفلاتر": "Filtres",
+  "مسح": "Effacer",
+  "الدكتور": "Enseignant",
+  "ابحث…": "Rechercher…",
+  "الأترام": "Semestres",
+  "كل الأترام": "Tous les semestres",
+  "الأرقام بالوقت، اضغط لتصير بالعدد": "Les chiffres sont en durée — appuyez pour le nombre",
+  "الأرقام بالعدد، اضغط لتصير بالوقت": "Les chiffres sont en nombre — appuyez pour la durée",
+  "بالوقت": "Durée",
+  "بالعدد": "Nombre"
  }
 }
